@@ -2,6 +2,10 @@
 
 A MERN stack web application that helps users manage and track their job applications in one place. Users can add, view, update, delete, search, and filter their applications through a simple dashboard.
 
+## Dashboard Screenshot
+
+![JobTrack Dashboard](screenshots/dashboard.png)
+
 ## Features
 
 - **Add Applications:** Save company name, job role, location, application date, status, and notes.
@@ -61,6 +65,8 @@ Job-Application-Tracker/
 │   │   └── main.jsx
 │   └── package.json
 │
+├── screenshots/
+│   └── dashboard.png
 ├── .gitignore
 └── README.md
 ```
